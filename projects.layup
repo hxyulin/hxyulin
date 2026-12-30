@@ -1,0 +1,28 @@
+// An arrow points from a project to one that uses it.
+diagram main "What uses what" type=graph width=1160 background-color=none {
+  row {
+    node hadris "hadris" style=process palette=blue
+    node keel "keel" style=process palette=green
+    node laminar "laminar" style=process palette=purple
+    node rxui "rxui" style=process palette=yellow
+  }
+  row {
+    node quon "quon" style=process palette=blue
+    node hadron "hadron" style=process palette=blue
+    node flux "flux" style=process palette=green
+    node tern "tern" style=process palette=green
+    node siphon "siphon" style=process palette=purple
+    node lm "laminar-lm" style=process palette=purple
+    node verlet "verlet" style=process palette=yellow
+    node velk "velk" style=process palette=yellow
+  }
+  ::hadris -> ::quon
+  ::hadris -> ::hadron
+  ::quon -> ::hadron
+  ::keel -> ::flux
+  ::keel -> ::tern
+  ::laminar -> ::siphon
+  ::laminar -> ::lm
+  ::rxui -> ::verlet
+  ::rxui -> ::velk
+}
